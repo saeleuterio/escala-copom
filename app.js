@@ -1,10 +1,6 @@
 // === CONFIGURAÇÃO ===
 const tabsConfig = [
   {
-    title: "NOVEMBRO 2026",
-    url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vS1CA6n--CWez-WSpU2iywOGZozDaAlWMjuYxlmHxnBRnS4VImWZCIlOMjd1EbPxYj9OTVPHBQ8oiPG/pub?gid=1999133186&single=true&output=csv",
-  },
-  {
     title: "DEZEMBRO 2026",
     url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vS1CA6n--CWez-WSpU2iywOGZozDaAlWMjuYxlmHxnBRnS4VImWZCIlOMjd1EbPxYj9OTVPHBQ8oiPG/pub?gid=1042171545&single=true&output=csv",
   },
@@ -15,6 +11,10 @@ const tabsConfig = [
   {
     title: "FEVEREIRO 2027",
     url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vS1CA6n--CWez-WSpU2iywOGZozDaAlWMjuYxlmHxnBRnS4VImWZCIlOMjd1EbPxYj9OTVPHBQ8oiPG/pub?gid=1702511010&single=true&output=csv",
+  },
+  {
+    title: "NOVEMBRO 2026",
+    url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vS1CA6n--CWez-WSpU2iywOGZozDaAlWMjuYxlmHxnBRnS4VImWZCIlOMjd1EbPxYj9OTVPHBQ8oiPG/pub?gid=1999133186&single=true&output=csv",
   },
   // { title: "OUTUBRO 2026", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vS1CA6n--CWez-WSpU2iywOGZozDaAlWMjuYxlmHxnBRnS4VImWZCIlOMjd1EbPxYj9OTVPHBQ8oiPG/pub?gid=708774371&single=true&output=csv",},
   // { title: "SETEMBRO 2026", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vS1CA6n--CWez-WSpU2iywOGZozDaAlWMjuYxlmHxnBRnS4VImWZCIlOMjd1EbPxYj9OTVPHBQ8oiPG/pub?gid=2132124606&single=true&output=csv",},
